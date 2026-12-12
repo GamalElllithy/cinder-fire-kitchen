@@ -1,0 +1,13 @@
+import puppeteer from 'puppeteer-core'
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--force-color-profile=srgb'] })
+const p = await b.newPage()
+await p.evaluateOnNewDocument(() => localStorage.setItem('cinder.locale', 'ar'))
+await p.setViewport({ width: 1440, height: 900 })
+await p.goto('http://127.0.0.1:4173/experience', { waitUntil: 'networkidle0', timeout: 90000 })
+await p.evaluate(async () => { await document.fonts.ready })
+await new Promise((r) => setTimeout(r, 1400))
+await p.evaluate(() => document.querySelector('#private-enquiry')?.scrollIntoView({ block: 'center', behavior: 'instant' }))
+await new Promise((r) => setTimeout(r, 800))
+await p.screenshot({ path: '/downloads/review4/experience-ar.jpg', type: 'jpeg', quality: 92 })
+await b.close()
+console.log('ok')

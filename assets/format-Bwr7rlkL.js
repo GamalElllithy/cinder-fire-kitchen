@@ -1,0 +1,1 @@
+function e(e){return`\u2066$${e}\u2069`}function t(e,t=`en`){return new Date(`${e}T12:00:00`).toLocaleDateString(t===`ar`?`ar-EG-u-nu-latn`:`en-GB`,{weekday:`short`,day:`numeric`,month:`short`})}function n(){let e=``;for(let t=0;t<6;t+=1)e+=`ABCDEFGHJKLMNPQRSTUVWXYZ23456789`[Math.floor(Math.random()*32)];return`CD-${e}`}export{e as n,n as r,t};

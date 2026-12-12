@@ -1,0 +1,492 @@
+[
+ {
+  "slug": "hero-fire",
+  "w": 1200,
+  "kb": 88
+ },
+ {
+  "slug": "hero-fire",
+  "w": 2000,
+  "kb": 170
+ },
+ {
+  "slug": "hero-reserve",
+  "w": 1200,
+  "kb": 34
+ },
+ {
+  "slug": "hero-reserve",
+  "w": 2000,
+  "kb": 67
+ },
+ {
+  "slug": "intro-chef",
+  "w": 900,
+  "kb": 27
+ },
+ {
+  "slug": "intro-chef",
+  "w": 1500,
+  "kb": 53
+ },
+ {
+  "slug": "signature-chicken",
+  "w": 900,
+  "kb": 101
+ },
+ {
+  "slug": "signature-chicken",
+  "w": 1600,
+  "kb": 304
+ },
+ {
+  "slug": "fire-charcoal",
+  "w": 700,
+  "kb": 35
+ },
+ {
+  "slug": "fire-charcoal",
+  "w": 1100,
+  "kb": 66
+ },
+ {
+  "slug": "fire-wood",
+  "w": 700,
+  "kb": 33
+ },
+ {
+  "slug": "fire-wood",
+  "w": 1100,
+  "kb": 64
+ },
+ {
+  "slug": "fire-ember",
+  "w": 700,
+  "kb": 34
+ },
+ {
+  "slug": "fire-ember",
+  "w": 1100,
+  "kb": 66
+ },
+ {
+  "slug": "fire-smoke",
+  "w": 700,
+  "kb": 55
+ },
+ {
+  "slug": "fire-smoke",
+  "w": 1100,
+  "kb": 106
+ },
+ {
+  "slug": "seasonal-produce",
+  "w": 900,
+  "kb": 173
+ },
+ {
+  "slug": "seasonal-produce",
+  "w": 1500,
+  "kb": 382
+ },
+ {
+  "slug": "space-01",
+  "w": 900,
+  "kb": 53
+ },
+ {
+  "slug": "space-01",
+  "w": 1500,
+  "kb": 119
+ },
+ {
+  "slug": "space-02",
+  "w": 900,
+  "kb": 132
+ },
+ {
+  "slug": "space-02",
+  "w": 1500,
+  "kb": 269
+ },
+ {
+  "slug": "space-03",
+  "w": 900,
+  "kb": 33
+ },
+ {
+  "slug": "space-03",
+  "w": 1500,
+  "kb": 63
+ },
+ {
+  "slug": "space-04",
+  "w": 900,
+  "kb": 81
+ },
+ {
+  "slug": "space-04",
+  "w": 1500,
+  "kb": 183
+ },
+ {
+  "slug": "space-05",
+  "w": 900,
+  "kb": 54
+ },
+ {
+  "slug": "space-05",
+  "w": 1500,
+  "kb": 121
+ },
+ {
+  "slug": "space-06",
+  "w": 900,
+  "kb": 44
+ },
+ {
+  "slug": "space-06",
+  "w": 1500,
+  "kb": 85
+ },
+ {
+  "slug": "people-brigade",
+  "w": 900,
+  "kb": 41
+ },
+ {
+  "slug": "people-brigade",
+  "w": 1500,
+  "kb": 89
+ },
+ {
+  "slug": "people-chef-pan",
+  "w": 800,
+  "kb": 35
+ },
+ {
+  "slug": "people-chef-pan",
+  "w": 1300,
+  "kb": 70
+ },
+ {
+  "slug": "people-plating",
+  "w": 800,
+  "kb": 35
+ },
+ {
+  "slug": "people-plating",
+  "w": 1300,
+  "kb": 67
+ },
+ {
+  "slug": "people-kitchen",
+  "w": 900,
+  "kb": 64
+ },
+ {
+  "slug": "people-kitchen",
+  "w": 1500,
+  "kb": 132
+ },
+ {
+  "slug": "people-oven",
+  "w": 800,
+  "kb": 52
+ },
+ {
+  "slug": "people-oven",
+  "w": 1300,
+  "kb": 100
+ },
+ {
+  "slug": "experience-dining",
+  "w": 900,
+  "kb": 16
+ },
+ {
+  "slug": "experience-dining",
+  "w": 1500,
+  "kb": 30
+ },
+ {
+  "slug": "experience-gather",
+  "w": 900,
+  "kb": 216
+ },
+ {
+  "slug": "experience-gather",
+  "w": 1500,
+  "kb": 466
+ },
+ {
+  "slug": "story-fire",
+  "w": 900,
+  "kb": 31
+ },
+ {
+  "slug": "story-fire",
+  "w": 1500,
+  "kb": 61
+ },
+ {
+  "slug": "texture-charcoal",
+  "w": 800,
+  "kb": 208
+ },
+ {
+  "slug": "texture-charcoal",
+  "w": 1400,
+  "kb": 494
+ },
+ {
+  "slug": "d-tomato",
+  "w": 700,
+  "kb": 30
+ },
+ {
+  "slug": "d-tomato",
+  "w": 1100,
+  "kb": 57
+ },
+ {
+  "slug": "d-cured-bass",
+  "w": 700,
+  "kb": 38
+ },
+ {
+  "slug": "d-cured-bass",
+  "w": 1100,
+  "kb": 72
+ },
+ {
+  "slug": "d-tartare",
+  "w": 700,
+  "kb": 111
+ },
+ {
+  "slug": "d-tartare",
+  "w": 1100,
+  "kb": 253
+ },
+ {
+  "slug": "d-greens",
+  "w": 700,
+  "kb": 51
+ },
+ {
+  "slug": "d-greens",
+  "w": 1100,
+  "kb": 88
+ },
+ {
+  "slug": "d-lamb",
+  "w": 700,
+  "kb": 18
+ },
+ {
+  "slug": "d-lamb",
+  "w": 1100,
+  "kb": 34
+ },
+ {
+  "slug": "d-bream",
+  "w": 700,
+  "kb": 37
+ },
+ {
+  "slug": "d-bream",
+  "w": 1100,
+  "kb": 73
+ },
+ {
+  "slug": "d-skewers",
+  "w": 700,
+  "kb": 134
+ },
+ {
+  "slug": "d-skewers",
+  "w": 1100,
+  "kb": 258
+ },
+ {
+  "slug": "d-wings",
+  "w": 700,
+  "kb": 28
+ },
+ {
+  "slug": "d-wings",
+  "w": 1100,
+  "kb": 53
+ },
+ {
+  "slug": "d-flatbread-herb",
+  "w": 700,
+  "kb": 41
+ },
+ {
+  "slug": "d-flatbread-herb",
+  "w": 1100,
+  "kb": 79
+ },
+ {
+  "slug": "d-flatbread-tomato",
+  "w": 700,
+  "kb": 47
+ },
+ {
+  "slug": "d-flatbread-tomato",
+  "w": 1100,
+  "kb": 92
+ },
+ {
+  "slug": "d-wood-chicken",
+  "w": 700,
+  "kb": 68
+ },
+ {
+  "slug": "d-wood-chicken",
+  "w": 1100,
+  "kb": 136
+ },
+ {
+  "slug": "d-sourdough",
+  "w": 700,
+  "kb": 49
+ },
+ {
+  "slug": "d-sourdough",
+  "w": 1100,
+  "kb": 107
+ },
+ {
+  "slug": "d-short-rib",
+  "w": 700,
+  "kb": 60
+ },
+ {
+  "slug": "d-short-rib",
+  "w": 1100,
+  "kb": 133
+ },
+ {
+  "slug": "d-potatoes",
+  "w": 700,
+  "kb": 104
+ },
+ {
+  "slug": "d-potatoes",
+  "w": 1100,
+  "kb": 217
+ },
+ {
+  "slug": "d-brisket",
+  "w": 700,
+  "kb": 23
+ },
+ {
+  "slug": "d-brisket",
+  "w": 1100,
+  "kb": 46
+ },
+ {
+  "slug": "d-ribs",
+  "w": 700,
+  "kb": 32
+ },
+ {
+  "slug": "d-ribs",
+  "w": 1100,
+  "kb": 63
+ },
+ {
+  "slug": "d-salmon",
+  "w": 700,
+  "kb": 28
+ },
+ {
+  "slug": "d-salmon",
+  "w": 1100,
+  "kb": 52
+ },
+ {
+  "slug": "d-rice-pudding",
+  "w": 700,
+  "kb": 62
+ },
+ {
+  "slug": "d-rice-pudding",
+  "w": 1100,
+  "kb": 119
+ },
+ {
+  "slug": "d-choc-tart",
+  "w": 700,
+  "kb": 26
+ },
+ {
+  "slug": "d-choc-tart",
+  "w": 1100,
+  "kb": 50
+ },
+ {
+  "slug": "d-custard",
+  "w": 700,
+  "kb": 79
+ },
+ {
+  "slug": "d-custard",
+  "w": 1100,
+  "kb": 160
+ },
+ {
+  "slug": "d-roast-fruit",
+  "w": 700,
+  "kb": 21
+ },
+ {
+  "slug": "d-roast-fruit",
+  "w": 1100,
+  "kb": 44
+ },
+ {
+  "slug": "d-lemonade",
+  "w": 700,
+  "kb": 36
+ },
+ {
+  "slug": "d-lemonade",
+  "w": 1100,
+  "kb": 73
+ },
+ {
+  "slug": "d-cherry-soda",
+  "w": 700,
+  "kb": 25
+ },
+ {
+  "slug": "d-cherry-soda",
+  "w": 1100,
+  "kb": 53
+ },
+ {
+  "slug": "d-cold-brew",
+  "w": 700,
+  "kb": 8
+ },
+ {
+  "slug": "d-cold-brew",
+  "w": 1100,
+  "kb": 19
+ },
+ {
+  "slug": "d-coffee",
+  "w": 700,
+  "kb": 56
+ },
+ {
+  "slug": "d-coffee",
+  "w": 1100,
+  "kb": 111
+ }
+]

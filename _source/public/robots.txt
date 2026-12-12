@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gamalelllithy.github.io/cinder-fire-kitchen/sitemap.xml

@@ -1,0 +1,1 @@
+function e(e,t={}){let n={event:e,...t,ts:Date.now()};window.dataLayer=window.dataLayer??[],window.dataLayer.push(n)}export{e as t};

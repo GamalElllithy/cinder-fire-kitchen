@@ -1,0 +1,43 @@
+{
+  "name": "cinder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "validate": "tsx scripts/validate-assets.ts",
+    "validate:client": "tsx scripts/validate-assets.ts --mode=client",
+    "build": "tsx scripts/validate-assets.ts --mode=portfolio && tsc --noEmit && vite build",
+    "build:client": "tsx scripts/validate-assets.ts --mode=client && tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --host 127.0.0.1",
+    "images": "node scripts/build-images.mjs",
+    "shots": "node scripts/shoot.mjs",
+    "postbuild": "node scripts/pages-postbuild.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "puppeteer-core": "^25.19.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/node_modules/@fontsource-variable/manrope/index.css">
+<link rel="stylesheet" href="/node_modules/@fontsource/instrument-serif/400.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#171614;color:#F1EBDD;font-family:'Manrope Variable',sans-serif;padding:48px 56px 44px}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid rgba(241,235,221,.18);padding-bottom:18px}
+  h1{font-family:'Instrument Serif',serif;font-size:52px;font-weight:400;letter-spacing:-.01em;line-height:1}
+  .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:#918A80}
+  .ember{color:#C65332}
+  .cols{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;margin-top:30px}
+  h2{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#918A80;font-weight:600;margin-bottom:14px}
+  .scene{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid rgba(241,235,221,.09)}
+  .scene .n{font-size:11px;color:#C65332;font-weight:700;letter-spacing:.08em;padding-top:2px}
+  .scene b{display:block;font-size:14px;letter-spacing:.02em;font-weight:700}
+  .scene span{display:block;font-size:11.5px;color:#918A80;margin-top:3px;line-height:1.45}
+  .page{padding:10px 0;border-bottom:1px solid rgba(241,235,221,.09)}
+  .page b{font-size:13px;font-weight:700}
+  .page span{display:block;font-size:11.5px;color:#918A80;margin-top:3px;line-height:1.45}
+  .page .u{color:#C65332;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
+  .strip{margin-top:26px;border:1px solid rgba(241,235,221,.16);padding:14px 18px;display:flex;gap:28px;font-size:11.5px;color:#918A80}
+  .strip b{color:#F1EBDD;font-weight:600}
+  .tag{display:inline-block;border:1px solid rgba(198,83,50,.55);color:#C65332;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;padding:2px 6px;margin-left:8px;vertical-align:2px}
+</style></head><body>
+<div class="top">
+  <div>
+    <div class="eyebrow">Cinder — brand site</div>
+    <h1 style="margin-top:10px">Site structure</h1>
+  </div>
+  <div class="eyebrow" style="text-align:right;line-height:1.9">Home, twelve scenes<br>Seven inner pages<br>English only</div>
+</div>
+<div class="cols">
+  <div>
+    <h2>Home — scene order</h2>
+    <div class="scene"><div class="n">01</div><div><b>Hero</b><span>Full-bleed fire photograph, headline on its own band, two CTAs, hours + address strip</span></div></div>
+    <div class="scene"><div class="n">02</div><div><b>The kitchen</b><span>Light section. Kitchen photograph + philosophy, CTA to the story</span></div></div>
+    <div class="scene"><div class="n">03</div><div><b>Signature dish</b><span>Ember-roasted chicken: story, ingredients, fire marks, chef note, price</span></div></div>
+    <div class="scene"><div class="n">04</div><div><b>The methods</b><span>Four fire panels — charcoal, wood, ember, smoke — each links into the menu</span></div></div>
+    <div class="scene"><div class="n">05</div><div><b>The menu</b><span>Editorial preview: one lead dish card + five price rows, CTA to full menu</span></div></div>
+    <div class="scene"><div class="n">06</div><div><b>Seasonal</b><span>Warm stone band, three plates that change with the week</span></div></div>
+    <div class="scene"><div class="n">07</div><div><b>The people</b><span>Brigade photograph, two kitchen frames, CTA to the team page</span></div></div>
+    <div class="scene"><div class="n">08</div><div><b>Tonight</b><span>Service strip: dinner hours, dish from the fire, reservations line</span></div></div>
+    <div class="scene"><div class="n">09</div><div><b>The room</b><span>Six-frame horizontal gallery, native snap scroll</span></div></div>
+    <div class="scene"><div class="n">10</div><div><b>Reservations</b><span>Ember band, book + call, address line</span></div></div>
+    <div class="scene"><div class="n">11</div><div><b>Footer</b><span>Wordmark, site links, find us, reservations, hours</span></div></div>
+    <div class="scene"><div class="n">12</div><div><b>Mobile action bar</b><span>Call · Book · Directions, fixed, mobile only</span></div></div>
+  </div>
+  <div>
+    <h2>Inner pages</h2>
+    <div class="page"><b>Menu</b> <span class="u">/menu</span><span>Hero → sticky category bar (7 fires + search) → filter chips → fire-mark legend → seven sections of dish rows → allergen / sourcing / price notes</span></div>
+    <div class="page"><b>Dish details</b> <span class="u">/menu/:slug</span><span>Sticky photograph, name, price, ingredients, how it is cooked, spice, chef note, allergens, three related plates</span></div>
+    <div class="page"><b>Our story</b> <span class="u">/story</span><span>Five chapters: the beginning, the ingredients, the fire, the craft, the promise</span></div>
+    <div class="page"><b>The people</b> <span class="u">/people</span><span>Three stations, four kitchen rules, the room team</span></div>
+    <div class="page"><b>The experience</b> <span class="u">/experience</span><span>Dining room, open kitchen, gather around, private dining with enquiry CTA</span></div>
+    <div class="page"><b>Reservations</b> <span class="u">/reservations</span><span>Five-step request (date, time, party, details, review) → pending status with reference, WhatsApp handoff, call</span></div>
+    <div class="page"><b>Visit</b> <span class="u">/visit</span><span>Address, hours, contact, getting here, reservation policy</span></div>
+    <div class="page"><b>Not found</b> <span class="u">*</span><span>Editorial 404 back into the menu</span></div>
+  </div>
+</div>
+<div class="strip">
+  <div><b>Header</b> — transparent over the fire, solid on scroll</div>
+  <div><b>Booking</b> — always one tap from the first screen</div>
+  <div><b>Fire marks</b> — charcoal / wood / ember / smoke / raw, on every dish</div>
+  <div><b>Language</b> — English, international</div>
+</div>
+</body></html>
